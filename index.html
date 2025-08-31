@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating Icons Background -->
+  <div class="floating-icons">
+    <span>🎓</span>
+    <span>📚</span>
+    <span>📅</span>
+    <span>⭐</span>
+    <span>🎉</span>
+    <span>🏫</span>
+  </div>
+
+  <!-- Login Page -->
+  <div id="login-page">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="login-error" class="error"></p>
+  </div>
+
+  <!-- Event Manager Page -->
+  <div id="app" style="display:none;">
+    <header>
+      <h1>🎓 College Event Manager</h1>
+    </header>
+
+    <div class="container">
+      <form id="event-form">
+        <input type="text" id="title" placeholder="Event Title" required>
+        <input type="text" id="college" placeholder="College Name" required>
+        <input type="date" id="date" required>
+        <input type="text" id="venue" placeholder="Venue" required>
+        <textarea id="description" placeholder="Description"></textarea>
+        <button type="submit">Add Event</button>
+      </form>
+
+      <div id="search-box">
+        <input type="text" id="search" placeholder="Search events..." onkeyup="searchEvent()">
+      </div>
+
+      <div id="event-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
